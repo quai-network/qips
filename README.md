@@ -17,5 +17,8 @@ Those proposing changes should consider that ultimately consent may rest with th
 | [7](qip-0007.md) | Consensus (hard fork) | Qi UTXO Ledger                   | wizeguyy | Standard | Draft  |
 | [8](qip-0008.md) | Consensus (hard fork) | Dynamic Tree Expansion           | wizeguyy    | Standard | Draft  |
 | [9](qip-0009.md) | Consensus(hard fork) | Interlinks | gameofpointers | standard | Draft |
+| [20](qip-0020.md) | Consensus (hard fork) | Post-Quantum Precompiles & Quantum Vaults | 0xalank | Standard | Draft |
+| [21](qip-0021.md) | Consensus (hard fork) / Applications | Post-Quantum Qi Cash & Hash-Only UTXO State | 0xalank | Standard | Draft |
+| [22](qip-0022.md) | Consensus (hard fork) | PQ AuxPoW Quorum & Async STARK Aggregation | 0xalank | Standard | Draft |
 
 <!-- IMPORTANT!  See the instructions at the top of this page, do NOT JUST add QIPs here! -->
